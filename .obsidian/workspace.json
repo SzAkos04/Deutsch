@@ -25,30 +25,6 @@
             }
           },
           {
-            "id": "1bd43e3f592d9835",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "04_Kurs/Materialen/sprich einfach b2.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "sprich einfach b2"
-            }
-          },
-          {
-            "id": "86e8eb7e41b2888f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "04_Kurs/Materialen/Extra/projekt-osdb2_compress.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "projekt-osdb2_compress"
-            }
-          },
-          {
             "id": "56b3ae685ac03e13",
             "type": "leaf",
             "state": {
@@ -61,7 +37,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -269,8 +245,8 @@
   },
   "active": "56b3ae685ac03e13",
   "lastOpenFiles": [
-    "04_Kurs/Német középfok félintenzív.md",
     "MOC.md",
+    "04_Kurs/Német középfok félintenzív.md",
     "04_Kurs/Materialen/sprich einfach b2.pdf",
     "04_Kurs/Materialen/Extra/Das Testbuch ÖSD.pdf",
     "04_Kurs/Materialen/Extra/Homonimák.pdf",
