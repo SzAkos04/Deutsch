@@ -73,12 +73,15 @@
             "id": "6ad798d6c0face72",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "04_Kurs/Materialen/sprich einfach b2.pdf"
+                "file": "04_Kurs/Német középfok félintenzív.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
               },
-              "icon": "lucide-file-text",
-              "title": "sprich einfach b2"
+              "icon": "lucide-file",
+              "title": "Német középfok félintenzív"
             }
           }
         ],
@@ -311,8 +314,8 @@
   },
   "active": "6ad798d6c0face72",
   "lastOpenFiles": [
-    "04_Kurs/Német középfok félintenzív.md",
     "MOC.md",
+    "04_Kurs/Német középfok félintenzív.md",
     "04_Kurs/Materialen/nemet_kozephalado_segedlet.pdf",
     "04_Kurs/Materialen/sprich einfach b2.pdf",
     "02_Vokabeln/Substantive/Achse.md",
