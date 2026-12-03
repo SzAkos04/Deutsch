@@ -35,9 +35,21 @@
               "icon": "lucide-file-text",
               "title": "sprich einfach b2"
             }
+          },
+          {
+            "id": "0ad84b276f01fec0",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "04_Kurs/Materialen/Extra/projekt-osdb2_compress.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "projekt-osdb2_compress"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -243,7 +255,7 @@
       "pseudo-mica:Change vibrancy": false
     }
   },
-  "active": "56b3ae685ac03e13",
+  "active": "0ad84b276f01fec0",
   "lastOpenFiles": [
     "MOC.md",
     "04_Kurs/Német középfok félintenzív.md",
